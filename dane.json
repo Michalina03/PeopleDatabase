@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "imie": "Andrzej",
+        "nazwisko": "Kmicic",
+        "wiek": 24,
+        "miasto": "Wołmontowicze",
+        "email": "olenkapls@gmail.com"
+    },
+    {
+        "id": 2,
+        "imie": "Stanisław",
+        "nazwisko": "Wokulski",
+        "wiek": 35,
+        "miasto": "Warszawa",
+        "email": "stanisław.wokulski@lektor.pl"
+    },
+    {
+        "id": 3,
+        "imie": "Helena",
+        "nazwisko": "Stawska",
+        "wiek": 28,
+        "miasto": "Warszawa",
+        "email": "helena.stawska@lektor.pl"
+    },
+    {
+        "id": 4,
+        "imie": "Ignacy",
+        "nazwisko": "Rzecki",
+        "wiek": 55,
+        "miasto": "Warszawa",
+        "email": "ignacy.rzecki@lektor.pl"
+    },
+    {
+        "id": 5,
+        "imie": "Izabela",
+        "nazwisko": "Łęcka",
+        "wiek": 22,
+        "miasto": "Warszawa",
+        "email": "izabela.łęcka@lektor.pl"
+    },
+    {
+        "id": 6,
+        "imie": "Konrad",
+        "nazwisko": "Walenrod",
+        "wiek": 40,
+        "miasto": "Kraków",
+        "email": "konrad.walenrod@lektor.pl"
+    },
+    {
+        "id": 7,
+        "imie": "Tadeusz",
+        "nazwisko": "Kościuszko",
+        "wiek": 45,
+        "miasto": "Kraków",
+        "email": "tadeusz.kościuszko@lektor.pl"
+    },
+    {
+        "id": 8,
+        "imie": "Wojciech",
+        "nazwisko": "Korfanty",
+        "wiek": 50,
+        "miasto": "Katowice",
+        "email": "wojciech.korfanty@lektor.pl"
+    },
+    {
+        "id": 9,
+        "imie": "Józef",
+        "nazwisko": "Piłsudski",
+        "wiek": 60,
+        "miasto": "Warszawa",
+        "email": "józef.piłsudski@lektor.pl"
+    }
+]

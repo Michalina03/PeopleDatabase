@@ -1,0 +1,9 @@
+ID: 1, Imie: Andrzej, Nazwisko: Kmicic, Wiek: 24, Miasto: Wołmontowicze, Email: olenkapls@gmail.com
+ID: 2, Imie: Stanisław, Nazwisko: Wokulski, Wiek: 35, Miasto: Warszawa, Email: stanisław.wokulski@lektor.pl
+ID: 3, Imie: Helena, Nazwisko: Stawska, Wiek: 28, Miasto: Warszawa, Email: helena.stawska@lektor.pl
+ID: 4, Imie: Ignacy, Nazwisko: Rzecki, Wiek: 55, Miasto: Warszawa, Email: ignacy.rzecki@lektor.pl
+ID: 5, Imie: Izabela, Nazwisko: Łęcka, Wiek: 22, Miasto: Warszawa, Email: izabela.łęcka@lektor.pl
+ID: 6, Imie: Konrad, Nazwisko: Walenrod, Wiek: 40, Miasto: Kraków, Email: konrad.walenrod@lektor.pl
+ID: 7, Imie: Tadeusz, Nazwisko: Kościuszko, Wiek: 45, Miasto: Kraków, Email: tadeusz.kościuszko@lektor.pl
+ID: 8, Imie: Wojciech, Nazwisko: Korfanty, Wiek: 50, Miasto: Katowice, Email: wojciech.korfanty@lektor.pl
+ID: 9, Imie: Józef, Nazwisko: Piłsudski, Wiek: 60, Miasto: Warszawa, Email: józef.piłsudski@lektor.pl
